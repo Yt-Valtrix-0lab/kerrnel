@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <!-- Amber ring "O" -->
+    <path
+        android:fillType="evenOdd"
+        android:fillColor="#F59E0B"
+        android:pathData="M15,3a12,12 0 1,0 0.01,0zM15,9.5a5.5,5.5 0 1,1 -0.01,0z" />
+    <!-- Patch chip -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M22,2h5a1.5,1.5 0 0,1 1.5,1.5v5a1.5,1.5 0 0,1 -1.5,1.5h-5a1.5,1.5 0 0,1 -1.5,-1.5v-5A1.5,1.5 0 0,1 22,2z" />
+    <path
+        android:fillColor="#0B0B0D"
+        android:pathData="M23.2,4.4h2.6v2.6h-2.6z" />
+</vector>

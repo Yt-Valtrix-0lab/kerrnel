@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Opatch" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Near-black background -->
+        <item name="android:windowBackground">#0B0B0D</item>
+        <item name="android:colorBackground">#0B0B0D</item>
+        <item name="android:statusBarColor">#0B0B0D</item>
+        <item name="android:navigationBarColor">#0B0B0D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Amber primary (patch theme) -->
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorOnPrimary">#1A1206</item>
+        <item name="colorPrimaryContainer">#3A2A0A</item>
+        <item name="colorOnPrimaryContainer">#FDE68A</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">#FB923C</item>
+        <item name="colorOnSecondary">#1A1206</item>
+        <item name="colorControlActivated">#F59E0B</item>
+
+        <!-- Neutral dark surfaces -->
+        <item name="colorSurface">#17171A</item>
+        <item name="colorOnSurface">#F5F6F7</item>
+        <item name="colorSurfaceContainer">#1B1C20</item>
+        <item name="colorSurfaceContainerHigh">#1F2126</item>
+        <item name="colorOutline">#2A2C31</item>
+    </style>
+</resources>

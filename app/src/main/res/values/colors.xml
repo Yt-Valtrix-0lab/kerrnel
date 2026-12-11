@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="op_bg">#0B0B0D</color>
+    <color name="op_surface">#17171A</color>
+    <color name="op_surface2">#1F2126</color>
+    <color name="op_outline">#2A2C31</color>
+    <color name="op_amber">#F59E0B</color>
+    <color name="op_amber_soft">#FDE68A</color>
+    <color name="op_text">#F5F6F7</color>
+    <color name="op_text2">#9AA0A6</color>
+    <color name="op_green">#34D399</color>
+    <color name="op_red">#F87171</color>
+    <color name="op_console">#121215</color>
+    <color name="op_grey">#5B6068</color>
+</resources>
